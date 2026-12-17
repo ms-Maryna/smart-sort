@@ -1,0 +1,418 @@
+
+body {
+  color: white;
+  margin: 0;
+
+  font-family: "Oswald", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+a {
+    text-decoration: none;
+    color: inherit;
+}
+li {
+    list-style: none;
+}
+ul {
+    margin: 0;
+    padding: 0;
+}
+header{
+    padding-top: 52px;    
+}
+
+header nav{
+  padding-left: 40px;
+  padding-right: 40px;
+  background-color: rgba(46, 47, 66, 0.9);
+  border-radius: 20px;
+}
+header nav ul{
+  display: flex;
+  justify-content: space-around;
+  gap: 30px;
+  padding-top: 24px;
+  padding-bottom: 24px;   
+}
+header nav ul li{
+  display: flex;
+  align-items: center;
+}
+header nav ul span{
+  display: none;
+}
+
+header nav ul {
+flex-direction: column;
+}
+
+header a:hover {
+    color: #3d9970;
+}
+
+footer {
+  padding: 18px 0;
+  background-color: rgba(46, 47, 66, 0.9);
+}
+
+.footer-row {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  text-align: center;
+}
+
+.footer-row p {
+  margin: 0;
+  font-size: 15px;
+}
+
+.footer-row .logo {
+  font-size: 22px;
+  font-weight: 700;
+  color: #8fd16a;
+}
+
+.main-padding {
+  padding-top: 124px;
+  padding-bottom: 124px;
+}
+
+.container {
+  max-width: 375px;
+  padding-left: 20px;
+  padding-right: 20px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+
+
+
+
+
+
+
+
+/* **************HOME***************** */
+
+.background-image-home {
+  position: fixed;
+  z-index: -1;
+
+  background-image: linear-gradient(
+      rgba(46, 47, 66, 0.3),
+      rgba(46, 47, 66, 0.3)
+    ),
+  url("../img/p1background.jpg");
+  background-repeat: no-repeat; 
+  background-size: cover; 
+  background-position: center; 
+  width: 100%;
+  height: 100%;
+}
+
+.main-section-home {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+}
+.div-home {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  width: 300px;
+  height: 300px;
+
+
+  background-color: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border-radius: 50%;
+  text-align: center;
+}
+
+.div-home p {
+  padding-left: 10px;
+  padding-right: 10px;
+}
+
+
+/* **************SORTING HOME SCHOOL WORK***************** */
+
+.background-div-image-sorting {
+  position: fixed;
+  z-index: -1;
+
+  background-color: rgba(46, 47, 66, 0.5);
+  width: 100%;
+  height: 100%;
+}
+
+.background-image-sorting {
+  width: 100%;
+  height: 100%;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  mix-blend-mode:lighten;
+}
+
+
+.hero-sorting {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.hero-sorting-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  text-align: center;
+  flex-direction: column;
+
+  max-width: 340px;
+  width: 100%;
+  height: 500px;
+
+  background-color: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border-radius: 50px;
+  padding: 20px;
+  margin: 20px 0;
+}
+.hero-sorting-container img {
+  border-radius: 30px;
+}
+.sorting-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  border-radius: 20px;
+  gap: 10px;
+}
+.sorting-list li {
+  display: flex;
+  text-align: center;
+  flex-direction: column;
+  max-width: 340px;
+  width: 100%;
+  background-color: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  padding: 20px;
+  margin: 20px 0;
+}
+
+.sorting-list ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  border-radius: 20px;
+  gap: 10px;
+}
+
+.sorting-list li img {
+  border-radius: 20px;
+}
+
+
+
+/* **************WASTE SORTING***************** */
+
+.background-image-waste {
+  position: fixed;
+  z-index: -1;
+
+  background-image: linear-gradient(
+      rgba(46, 47, 66, 0.3),
+      rgba(46, 47, 66, 0.3)
+    ),
+  url("../img/p3background.jpg");
+  background-repeat: no-repeat; 
+  background-size: cover; 
+  background-position: center; 
+  width: 100%;
+  height: 100%;
+}
+
+.main-list-west {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+}
+
+.item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+
+  color: #232323;
+  background-color: #fff;
+  border-radius: 20px;
+
+  height: 750px;
+  width: 280px;
+
+  padding: 20px;
+  margin: 20px;
+
+  transition: transform 0.5s ease;
+}
+.item:hover {
+  transform:scale(1.05);
+}
+.item img {
+  height: 70%;
+}
+.item h2 {
+  font-size: 24px;
+  font-weight: 800;
+}
+.item p {
+  font-size: 16px;
+  font-weight: 600;
+  padding: 10px;
+}
+
+
+
+
+
+
+/* **************RECYCLING IRELAND***************** */
+
+.background-image-recycling {
+  position: fixed;
+  z-index: -1;
+
+  background-image: linear-gradient(
+      rgba(46, 47, 66, 0.3),
+      rgba(46, 47, 66, 0.3)
+    ),
+  url("../img/p4background.jpg");
+  background-repeat: no-repeat; 
+  background-size: cover; 
+  background-position: center; 
+  width: 100%;
+  height: 100%;
+  
+}
+
+
+
+
+.resource-section {
+  margin-bottom: 40px;
+  padding: 20px;
+  background-color: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+}
+
+.resource-section h2 {
+  font-size: 26px;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.resource-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 20px;
+  padding: 20px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+.resource-item:last-child {
+  border-bottom: none;
+}
+
+.resource-image {
+  flex-shrink: 0;
+  width: 100%;
+  max-width: 260px;
+  height: 190px;
+  object-fit: cover;
+  border-radius: 20px;
+}
+
+.resource-content h3 {
+  font-size: 22px;
+  margin-top: 0;
+  margin-bottom: 5px;
+}
+
+.resource-content p {
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.resource-content a {
+  display: inline-block;
+  color: #a8e6c1;
+  font-weight: bold;
+  text-decoration: underline;
+  margin-top: 5px;
+}
+
+.resource-content a:hover {
+  color: #ffffff;
+}
+
+@media screen and (min-width: 768px) {
+  .container {  
+    max-width: 768px;
+    padding-left: 32px;
+    padding-right: 32px;
+  }
+
+  .footer-row {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+
+  .resource-item {
+    flex-direction: row;
+    text-align: left;
+    gap: 30px;
+  }
+
+    .hero-sorting-container {
+    max-width: 50%;
+  }
+
+  .item {
+    height: 630px;
+  }
+
+}
+
+@media screen and (min-width: 1280px) {
+  .container {
+    max-width: 1280px;
+    padding-left: 100px;
+    padding-right: 100px;
+  }
+
+  header nav ul {
+    flex-direction: row;
+  }
+
+    header nav ul span{
+    display: flex;
+    align-items: center;
+  }
+}
